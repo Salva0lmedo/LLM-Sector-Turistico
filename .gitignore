@@ -1,0 +1,12 @@
+# Modelos (pesan GBs)
+models/
+*.bin
+*.safetensors
+
+# Datos y caches
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+
+# Entorno virtual
+venv/
