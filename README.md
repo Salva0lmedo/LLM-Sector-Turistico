@@ -310,8 +310,8 @@ caso4-gestion-opiniones-hotel/
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/usuario/caso4-gestion-opiniones-hotel.git
-cd caso4-gestion-opiniones-hotel
+git clone https://github.com/Salva0lmedo/LLM-Sector-Turistico.git
+cd LLM-Sector-Turistico
 
 # 2. Crear entorno virtual
 python -m venv venv
@@ -342,4 +342,3 @@ datasets>=2.18.0
 
 ---
 
-*Proyecto desarrollado para la asignatura **Programación de Inteligencia Artificial**.*
